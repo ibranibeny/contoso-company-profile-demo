@@ -14,6 +14,10 @@
   });
 
   document.getElementById('q').value = query;
-  document.getElementById('search-summary').innerHTML =
-    matches + ' result(s) for <strong>' + query + '</strong>';
+  const searchSummary = document.getElementById('search-summary');
+  searchSummary.textContent = '';
+  searchSummary.appendChild(document.createTextNode(matches + ' result(s) for '));
+  const highlightedQuery = document.createElement('strong');
+  highlightedQuery.textContent = query;
+  searchSummary.appendChild(highlightedQuery);
 })();
