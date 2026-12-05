@@ -1,0 +1,84 @@
+<%
+  const applyHref = function (subject) {
+    return 'mailto:' + careers.apply.email + '?subject=' + encodeURIComponent(subject);
+  };
+-%>
+<%- include('../partials/head', { title: careers.meta.title, description: careers.meta.description }) %>
+<%- include('../partials/header') %>
+<%- include('../partials/page-hero', { eyebrow: careers.hero.eyebrow, heading: careers.hero.heading, lead: careers.hero.lead, image: careers.hero.image, imageAlt: careers.hero.imageAlt }) %>
+
+<section class="section">
+  <div class="container split split-media">
+    <figure class="media-frame">
+      <img src="<%= careers.why.image %>" alt="<%= careers.why.imageAlt %>" width="1200" height="675" loading="lazy">
+      <figcaption><%= careers.why.caption %></figcaption>
+    </figure>
+    <div>
+      <p class="eyebrow"><%= careers.why.eyebrow %></p>
+      <h2 class="h2"><%= careers.why.title %></h2>
+      <p class="muted"><%= careers.why.text %></p>
+      <ul class="feature-list">
+        <% careers.why.points.forEach(function (point) { %>
+        <li>
+          <span class="tick"><%- include('../partials/icon', { name: 'check' }) %></span>
+          <div><strong><%= point.title %></strong><p><%= point.text %></p></div>
+        </li>
+        <% }) %>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="open-roles">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow"><%= careers.roles.eyebrow %></p>
+      <h2><%= careers.roles.title %></h2>
+      <p><%= careers.roles.text %></p>
+    </div>
+    <div class="grid grid-3">
+      <% careers.roles.items.forEach(function (role) { %>
+      <article class="card role-card">
+        <span class="icon-badge"><%- include('../partials/icon', { name: role.icon }) %></span>
+        <h3><%= role.title %></h3>
+        <p><%= role.summary %></p>
+        <dl class="role-meta">
+          <div><dt><%= careers.roles.labels.team %></dt><dd><%= role.team %></dd></div>
+          <div><dt><%= careers.roles.labels.location %></dt><dd><%= role.location %></dd></div>
+          <div><dt><%= careers.roles.labels.type %></dt><dd><%= role.type %></dd></div>
+        </dl>
+        <a class="card-link" href="<%= applyHref(careers.apply.subjectPrefix + ' ' + role.title + ' (' + role.location + ')') %>"><%= careers.roles.labels.apply %> <%= role.title %> <span aria-hidden="true">&rarr;</span></a>
+      </article>
+      <% }) %>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head center">
+      <p class="eyebrow"><%= careers.process.eyebrow %></p>
+      <h2><%= careers.process.title %></h2>
+    </div>
+    <ol class="process">
+      <% careers.process.steps.forEach(function (step, i) { %>
+      <li>
+        <span class="step-no"><%= String(i + 1).padStart(2, '0') %></span>
+        <h3><%= step.name %></h3>
+        <p><%= step.text %></p>
+      </li>
+      <% }) %>
+    </ol>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container cta-inner">
+    <div>
+      <h2><%= careers.apply.title %></h2>
+      <p><%= careers.apply.text %></p>
+    </div>
+    <a class="btn btn-light" href="<%= applyHref(careers.apply.openSubject) %>"><%- include('../partials/icon', { name: 'mail' }) %><span><%= careers.apply.buttonLabel %> <%= careers.apply.email %></span></a>
+  </div>
+</section>
+<%- include('../partials/footer') %>

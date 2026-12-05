@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "title": "Careers",
+    "description": "Open roles, benefits, learning budget and hybrid work at Contoso Technology Solutions in Jakarta, Surabaya and Singapore."
+  },
+  "hero": {
+    "eyebrow": "Careers at Contoso",
+    "heading": "Build the IT that keeps the region running",
+    "lead": "We are hiring 120 engineers in Jakarta, Surabaya and Singapore next year. Join the teams that design, secure and run critical services for banks, public agencies and growing enterprises.",
+    "image": "assets/img/contoso-team.webp",
+    "imageAlt": "Contoso consultants planning a project together in a bright office"
+  },
+  "why": {
+    "eyebrow": "Why work at Contoso",
+    "title": "Grow your craft with people who care about quality",
+    "text": "Our engineers work on platforms that thousands of people depend on every day. We give them the time, tools and support to do that work well and keep learning while they do it.",
+    "image": "assets/img/contoso-noc.webp",
+    "imageAlt": "Engineers monitoring dashboards in the Contoso network and security operations centre",
+    "caption": "Our NOC and SOC team, Jakarta",
+    "points": [
+      { "title": "Benefits that look after you", "text": "Private health cover for you and your family, a yearly health check, 20 days of paid leave and a company pension plan." },
+      { "title": "A personal learning budget", "text": "Money every year for courses, conferences and certification exams, plus two paid study days each quarter." },
+      { "title": "Hybrid work", "text": "Agree an office and home rhythm with your team, keep shared core hours and get an allowance for your home workspace." }
+    ]
+  },
+  "roles": {
+    "eyebrow": "Open roles",
+    "title": "Find your next role",
+    "text": "Every role below is full-time and hybrid. Apply by email and mention the role in the subject line.",
+    "labels": { "team": "Team", "location": "Location", "type": "Work model", "apply": "Apply for" },
+    "items": [
+      {
+        "title": "Cloud Engineer",
+        "icon": "cloud",
+        "team": "Cloud & Infrastructure",
+        "location": "Jakarta",
+        "type": "Full-time, hybrid",
+        "summary": "Design and automate landing zones, hybrid networks and Kubernetes platforms for enterprise and public-sector clients."
+      },
+      {
+        "title": "Security Analyst",
+        "icon": "shield",
+        "team": "Cybersecurity",
+        "location": "Surabaya",
+        "type": "Full-time, hybrid",
+        "summary": "Investigate alerts, hunt threats and help clients contain incidents as part of our 24/7 managed detection and response service."
+      },
+      {
+        "title": "Data Engineer",
+        "icon": "data",
+        "team": "Data & AI",
+        "location": "Singapore",
+        "type": "Full-time, hybrid",
+        "summary": "Build governed data pipelines and analytics platforms that help clients take AI agents from pilot to production."
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "How we hire",
+    "title": "A clear and respectful hiring process",
+    "steps": [
+      { "name": "Apply", "text": "Email your CV and a short note about the role that interests you." },
+      { "name": "Introductory call", "text": "A 30-minute conversation with our talent team about your experience and goals." },
+      { "name": "Technical conversation", "text": "Talk through real problems with the engineers you would work with. No trick questions." },
+      { "name": "Offer", "text": "We aim to share a decision within two weeks of your introductory call." }
+    ]
+  },
+  "apply": {
+    "title": "Ready to apply?",
+    "text": "Send your CV and the role you are interested in. Cannot see the right role? Send an open application and tell us how you would like to contribute.",
+    "email": "careers@contoso.com",
+    "buttonLabel": "Email",
+    "subjectPrefix": "Application:",
+    "openSubject": "Open application"
+  }
+}

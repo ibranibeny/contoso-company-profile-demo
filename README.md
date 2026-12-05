@@ -20,7 +20,7 @@ It is the public company profile website of **Contoso Technology Solutions**, a 
 
 | Path | What it is |
 | --- | --- |
-| `src/pages/*.ejs` | One template per page: home, solutions, about us, newsroom, contact |
+| `src/pages/*.ejs` | One template per page: home, solutions, about us, newsroom, careers, contact |
 | `src/partials/` | Shared head, header, footer, page hero and icons |
 | `src/data/*.json` | All site content; each file becomes a template variable |
 | `src/assets/` | CSS, JavaScript, logo and photography |
