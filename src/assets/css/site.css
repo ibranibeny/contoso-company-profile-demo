@@ -201,6 +201,13 @@ p { margin: 0 0 .75rem; }
 .search input { flex: 1 1 260px; width: auto; }
 .search-summary { color: var(--muted); min-height: 1.6em; }
 
+/* Careers */
+.role-card { display: flex; flex-direction: column; align-items: flex-start; }
+.role-meta { display: grid; gap: .35rem; width: 100%; margin: auto 0 1.2rem; padding-top: 1rem; border-top: 1px solid var(--line); font-size: .92rem; }
+.role-meta div { display: flex; gap: .75rem; }
+.role-meta dt { flex: none; min-width: 6.2rem; font-weight: 700; color: var(--ink); }
+.role-meta dd { margin: 0; color: var(--muted); }
+
 /* Contact page */
 .contact-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 2rem; align-items: start; }
 .contact-side { display: grid; gap: 1rem; }
@@ -236,20 +243,26 @@ input:focus, select:focus, textarea:focus, .btn:focus-visible, a:focus-visible {
 .footer-note { border-top: 1px solid rgba(255, 255, 255, .12); margin-top: 2.6rem; padding-top: 1.3rem; font-size: .84rem; display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 
 /* Responsive */
+@media (min-width: 1001px) and (max-width: 1120px) {
+  .site-nav { gap: .6rem; }
+  .site-nav a { padding-inline: .55rem; white-space: nowrap; }
+}
 @media (max-width: 1024px) {
   .grid-4 { grid-template-columns: repeat(2, 1fr); }
   .process { grid-template-columns: repeat(2, 1fr); }
   .people { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 1000px) {
+  .nav-toggle { display: inline-flex; }
+  .site-nav { position: absolute; top: 76px; left: -1.25rem; right: -1.25rem; background: #fff; border-bottom: 1px solid var(--line); display: none; flex-direction: column; align-items: stretch; padding: .75rem 1.25rem 1.25rem; gap: .75rem; }
+  .site-nav.open { display: flex; }
+  .site-nav ul { flex-direction: column; }
 }
 @media (max-width: 900px) {
   .grid-3, .split, .solution-row, .contact-grid, .footer-grid { grid-template-columns: 1fr; }
   .stats-grid { grid-template-columns: repeat(2, 1fr); }
   .hero { min-height: 560px; }
   .hero::before { background: linear-gradient(180deg, rgba(5, 14, 31, .9), rgba(5, 14, 31, .75)); }
-  .nav-toggle { display: inline-flex; }
-  .site-nav { position: absolute; top: 76px; left: -1.25rem; right: -1.25rem; background: #fff; border-bottom: 1px solid var(--line); display: none; flex-direction: column; align-items: stretch; padding: .75rem 1.25rem 1.25rem; gap: .75rem; }
-  .site-nav.open { display: flex; }
-  .site-nav ul { flex-direction: column; }
   .topbar-inner span { display: none; }
 }
 @media (max-width: 600px) {
